@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "module": "ESNext",
+    "outDir": "./dist",
+    "types": ["node"]
+  },
+  "include": ["./scripts/**/*.ts","./.vite/**/*.ts"]
+}
