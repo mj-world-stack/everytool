@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 255 255 255;
+  --foreground: 0 0 0;
+  --card: 255 255 255;
+  --card-foreground: 0 0 0;
+  --popover: 255 255 255;
+  --popover-foreground: 0 0 0;
+  --primary: 220 230 243;
+  --primary-foreground: 0 0 0;
+  --secondary: 243 244 246;
+  --secondary-foreground: 0 0 0;
+  --muted: 209 213 219;
+  --muted-foreground: 107 114 128;
+  --accent: 229 234 240;
+  --accent-foreground: 0 0 0;
+  --border: 191 193 198;
+  --input: 191 193 198;
+  --ring: 220 230 243;
+}
+
+.dark {
+  --background: 15 23 42;
+  --foreground: 225 228 234;
+  --card: 15 23 42;
+  --card-foreground: 225 228 234;
+  --popover: 15 23 42;
+  --popover-foreground: 225 228 234;
+  --primary: 17 24 39;
+  --primary-foreground: 255 255 255;
+  --secondary: 51 65 85;
+  --secondary-foreground: 255 255 255;
+  --muted: 113 122 138;
+  --muted-foreground: 161 168 188;
+  --accent: 30 41 58;
+  --accent-foreground: 255 255 255;
+  --border: 51 65 85;
+  --input: 51 65 85;
+  --ring: 78 82 110;
+}
+
+html {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+body {
+  color: rgb(var(--foreground));
+  background-color: rgb(var(--background));
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Tailwind classes use these CSS variables */
+:root {
+  --tw-bg-opacity: 1;
+  --tw-text-opacity: 1;
+}
+
+.bg-background { background-color: rgb(var(--background) / var(--tw-bg-opacity)); }
+.text-foreground { color: rgb(var(--foreground) / var(--tw-text-opacity)); }
+.bg-card { background-color: rgb(var(--card) / var(--tw-bg-opacity)); }
+.text-card-foreground { color: rgb(var(--card-foreground) / var(--tw-text-opacity)); }
+.bg-popover { background-color: rgb(var(--popover) / var(--tw-bg-opacity)); }
+.text-popover-foreground { color: rgb(var(--popover-foreground) / var(--tw-text-opacity)); }
+.bg-primary { background-color: rgb(var(--primary) / var(--tw-bg-opacity)); }
+.text-primary { color: rgb(var(--primary-foreground) / var(--tw-text-opacity)); }
+.bg-primary-hover { background-color: rgb(var(--primary-foreground) / var(--tw-bg-opacity)); }
+.bg-secondary { background-color: rgb(var(--secondary) / var(--tw-bg-opacity)); }
+.text-secondary-foreground { color: rgb(var(--secondary-foreground) / var(--tw-text-opacity)); }
+.bg-muted { background-color: rgb(var(--muted) / var(--tw-bg-opacity)); }
+.text-muted-foreground { color: rgb(var(--muted-foreground) / var(--tw-text-opacity)); }
+.bg-accent { background-color: rgb(var(--accent) / var(--tw-bg-opacity)); }
+.text-accent-foreground { color: rgb(var(--accent-foreground) / var(--tw-text-opacity)); }
+.border-border { border-color: rgb(var(--border) / var(--tw-bg-opacity)); }
+.bg-input { background-color: rgb(var(--input) / var(--tw-bg-opacity)); }
+.border-input { border-color: rgb(var(--input) / var(--tw-bg-opacity)); }
+.bg-ring { background-color: rgb(var(--ring) / var(--tw-bg-opacity)); }
+.text-ring { color: rgb(var(--ring) / var(--tw-text-opacity)); }
+
+/* Sidebar styles */
+.sidebar-bg { background-color: rgb(var(--background) / var(--tw-bg-opacity)); }
+.sidebar-foreground { color: rgb(var(--foreground) / var(--tw-text-opacity)); }
+.sidebar-border { border-color: rgb(var(--border) / var(--tw-bg-opacity)); }
+.sidebar-accent { background-color: rgb(var(--accent) / var(--tw-bg-opacity)); }
+
+/* Animated spinner */
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
